@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Tasks Playground</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="script.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <h1>🚀 JavaScript Tasks Playground</h1>
+
+            <p>Interactive JavaScript Practice</p>
+
+        </div>
+
+    </header>
+
+
+
+    <section class="hero">
+
+        <h2>Learn JavaScript by Solving Problems</h2>
+
+        <p>
+            This project contains interactive implementations of JavaScript
+            tasks using HTML, CSS and JavaScript.
+        </p>
+
+    </section>
+
+
+
+    <section class="controls">
+
+        <input type="text" id="searchInput" placeholder="🔍 Search task...">
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="minimum">
+                Minimum
+            </button>
+
+            <button class="filter" data-filter="normal">
+                Normal
+            </button>
+
+            <button class="filter" data-filter="maximum">
+                Maximum
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <main class="tasks">
+
+
+
+        <!-- ====================================================== -->
+        <!-- ==================== MINIMUM ========================== -->
+        <!-- ====================================================== -->
+
+
+        <section class="task-card minimum">
+
+            <h3>👶 Age Checker</h3>
+
+            <input type="number" id="ageInput" placeholder="Enter age">
+
+            <button onclick="checkAge()">
+                Determine
+            </button>
+
+            <div class="result" id="ageResult">
+            </div>
+
+        </section>
+
+
+
+        <section class="task-card minimum">
+
+            <h3>⌨ Keyboard Symbol</h3>
+
+            <input type="number" min="0" max="9" id="symbolInput" placeholder="Number from 0-9">
+
+            <button onclick="showSymbol()">
+
+                Show Symbol
+
+            </button>
+
+            <div class="result" id="symbolResult">
+            </div>
+
+        </section>
+
+
+
+        <section class="task-card minimum">
+
+            <h3>➕ Sum of Range</h3>
+
+            <input id="startRange" type="number" placeholder="Start">
+
+            <input id="endRange" type="number" placeholder="End">
+
+            <button onclick="sumRange()">
+
+                Calculate
+
+            </button>
+
+            <div class="result" id="sumResult">
+            </div>
+
+        </section>
+
+
+
+        <section class="task-card minimum">
+
+            <h3>📐 Greatest Common Divisor</h3>
+
+            <input id="gcd1" type="number" placeholder="First number">
+
+            <input id="gcd2" type="number" placeholder="Second number">
+
+            <button onclick="findGCD()">
+
+                Find
+
+            </button>
+
+            <div id="gcdResult" class="result">
+            </div>
+
+        </section>
+
+
+
+
+        <section class="task-card minimum">
+
+            <h3>📊 Divisors</h3>
+
+            <input type="number" id="divisorInput" placeholder="Enter number">
+
+            <button onclick="findDivisors()">
+
+                Show Divisors
+
+            </button>
+
+            <div class="result" id="divisorResult">
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <!-- ====================================================== -->
+        <!-- ===================== NORMAL ========================= -->
+        <!-- ====================================================== -->
+
+
+
+        <section class="task-card normal">
+
+            <h3>🔄 Palindrome</h3>
+
+            <input id="palindromeInput" placeholder="Five-digit number">
+
+            <button onclick="checkPalindrome()">
+
+                Check
+
+            </button>
+
+            <div class="result" id="palindromeResult">
+            </div>
+
+        </section>
+
+
+
+
+        <section class="task-card normal">
+
+            <h3>💰 Discount Calculator</h3>
+
+            <input id="purchaseInput" type="number" placeholder="Purchase amount">
+
+            <button onclick="calculateDiscount()">
+
+                Calculate
+
+            </button>
+
+            <div class="result" id="discountResult">
+            </div>
+
+        </section>
+
+
+
+
+        <section class="task-card normal">
+
+            <h3>📈 Statistics</h3>
+
+            <textarea id="statsInput" placeholder="Enter 10 numbers separated by spaces"></textarea>
+
+            <button onclick="calculateStatistics()">
+
+                Calculate
+
+            </button>
+
+            <div class="result" id="statsResult">
+            </div>
+
+        </section>
+
+
+
+
+        <section class="task-card normal">
+
+            <h3>📅 Days of Week</h3>
+
+            <button onclick="nextDay()">
+
+                Next Day
+
+            </button>
+
+            <div class="result" id="dayResult">
+            </div>
+
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- ==================== MAXIMUM ========================= -->
+        <!-- ====================================================== -->
+
+
+        <section class="task-card maximum">
+
+            <h3>🎯 Guess the Number</h3>
+
+            <p>Think of a number from 0 to 100.</p>
+
+            <button id="startGuessBtn" onclick="startGuessGame()">
+                Start Game
+            </button>
+
+            <p id="guessText"></p>
+
+            <div class="guessButtons">
+
+                <button onclick="guessHigher()">
+                    Higher ⬆
+                </button>
+
+                <button onclick="guessEqual()">
+                    Correct ✅
+                </button>
+
+                <button onclick="guessLower()">
+                    Lower ⬇
+                </button>
+
+            </div>
+
+            <button class="reset-btn" onclick="resetGuessGame()">
+                🔄 Reset
+            </button>
+
+            <div id="guessResult" class="result"></div>
+
+        </section>
+
+
+
+
+        <section class="task-card maximum">
+
+            <h3>✖ Multiplication Table</h3>
+
+            <button onclick="generateTable()">
+
+                Generate
+
+            </button>
+
+            <div id="tableResult" class="table-wrapper">
+            </div>
+
+        </section>
+
+
+
+
+        <section class="task-card maximum">
+
+            <h3>📆 Next Date</h3>
+
+            <input id="day" type="number" placeholder="Day">
+
+            <input id="month" type="number" placeholder="Month">
+
+            <input id="year" type="number" placeholder="Year">
+
+            <button onclick="nextDate()">
+
+                Calculate
+
+            </button>
+
+            <div id="dateResult" class="result">
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+
+            JavaScript Tasks Playground © 2026
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
